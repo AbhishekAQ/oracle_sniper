@@ -143,7 +143,15 @@ export SSH_PUBLIC_KEY="$(cat oci_ssh.pub)"
 # A large RUN_MINUTES makes the script loop until it gets an instance
 RUN_MINUTES=100000 python oracle_sniper.py
 ```
+---
 
+## About the Creator
+
+Built and maintained by **[GhostDevExplains](https://www.youtube.com/@ghostdevexplains)**.
+
+Subscribe for more tutorials on cloud computing, AI development tools, automation, and developer resources.
+
+**YouTube:** https://www.youtube.com/@ghostdevexplains
 ---
 
 ## Disclaimer
